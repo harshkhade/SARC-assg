@@ -29,25 +29,25 @@ export default function Connect() {
     {
       id: 1,
       name: 'Instagram',
-      url: 'https://instagram.com',
+      url: 'https://www.instagram.com/sarc_iitb/',
       icon: '📷',
     },
     {
       id: 2,
       name: 'Facebook',
-      url: 'https://facebook.com',
+      url: 'https://www.facebook.com/SARC.IITB/',
       icon: '👥',
     },
     {
       id: 3,
       name: 'YouTube',
-      url: 'https://youtube.com',
+      url: 'https://www.youtube.com/c/SARCIITBombay',
       icon: '🎥',
     },
     {
       id: 4,
       name: 'LinkedIn',
-      url: 'https://linkedin.com',
+      url: 'https://in.linkedin.com/company/sarc-iitbombay',
       icon: '💼',
     },
   ]
